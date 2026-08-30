@@ -1,2 +1,2 @@
-# Cindy-Went-to-Shower-Demo
-A simple homebrew platformer for the Nintendo Wii
+# Getting Started
+To install the game,
